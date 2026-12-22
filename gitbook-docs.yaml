@@ -47,8 +47,8 @@ site:
         directory: ./_StatusPage
     - type: space
       key: space-1
-      title: Overview
-      path: overview
+      title: Imported content
+      path: imported-content
       draft: true
       content:
-        directory: ./overview
+        directory: ./imported-content
