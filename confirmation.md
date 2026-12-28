@@ -685,7 +685,7 @@ Examples:
 
 ## itsme Discovery Document
 
-<ul class="tab" data-tab="ff166ffd-3224-43d2-81fb-803fc3e2df25">
+<ul class="tab" data-tab="5a2a3cbf-79bf-4e5c-a18b-dd63babef3e7">
     
         <li class="active">
             <a href="">Public- and private-key </a>
@@ -696,7 +696,7 @@ Examples:
         </li>
     
 </ul>
-<ul class="tab-content" id="ff166ffd-3224-43d2-81fb-803fc3e2df25">
+<ul class="tab-content" id="5a2a3cbf-79bf-4e5c-a18b-dd63babef3e7">
     
         <li class="active">
 <p><b><code>GET https://idp.<i><b>[e2e/prd]</b></i>.itsme.services/v2/.well-known/openid-configuration</code></b></p>
@@ -736,7 +736,7 @@ Examples:
 
 ## Authorization Request
 
-<ul class="tab" data-tab="3b1f7e73-1172-4ec1-9974-e13b930857e7">
+<ul class="tab" data-tab="5b219975-0b6a-43ff-a561-f5c34399470f">
     
         <li class="active">
             <a href="">Public- and private-key </a>
@@ -747,7 +747,7 @@ Examples:
         </li>
     
 </ul>
-<ul class="tab-content" id="3b1f7e73-1172-4ec1-9974-e13b930857e7">
+<ul class="tab-content" id="5b219975-0b6a-43ff-a561-f5c34399470f">
     
         <li class="active">
 <p><b><code>GET https://idp.<i><b>[e2e/prd]</b></i>.itsme.services/v2/authorization</code></b></p>
@@ -1395,7 +1395,7 @@ Examples:
 
 ### Example
 
-<ul class="tab" data-tab="017dd318-c748-41c9-a747-1e23c6e9e202">
+<ul class="tab" data-tab="4718f595-f66f-4de7-bd8f-2617d419f328">
     
         <li class="active">
             <a href="">Public- and private-key </a>
@@ -1406,7 +1406,7 @@ Examples:
         </li>
     
 </ul>
-<ul class="tab-content" id="017dd318-c748-41c9-a747-1e23c6e9e202">
+<ul class="tab-content" id="4718f595-f66f-4de7-bd8f-2617d419f328">
     
         <li class="active">
 <p><strong><em>Request</em></strong></p>
@@ -1469,7 +1469,7 @@ response_type=code
 <a id="TokenReq"></a>
 ## Token Request
 
-<ul class="tab" data-tab="64f775c9-ef1a-4a99-8d11-c9661fd05038">
+<ul class="tab" data-tab="3f14b034-0d05-4a86-94e3-b7184f67cc85">
     
         <li class="active">
             <a href="">Public- and private-key </a>
@@ -1480,7 +1480,7 @@ response_type=code
         </li>
     
 </ul>
-<ul class="tab-content" id="64f775c9-ef1a-4a99-8d11-c9661fd05038">
+<ul class="tab-content" id="3f14b034-0d05-4a86-94e3-b7184f67cc85">
     
         <li class="active">
 <p><b><code>POST https://idp.<i><b>[e2e/prd]</b></i>.itsme.services/v2/token</code></b></p>
@@ -1730,7 +1730,7 @@ response_type=code
 
 ### Example
 
-<ul class="tab" data-tab="7928f2fe-c20c-47b5-94be-059e4e4ef8d5">
+<ul class="tab" data-tab="563b0c3f-eb1f-4222-83f2-8bb4db7b10d3">
     
         <li class="active">
             <a href="">Public- and private-key </a>
@@ -1741,7 +1741,7 @@ response_type=code
         </li>
     
 </ul>
-<ul class="tab-content" id="7928f2fe-c20c-47b5-94be-059e4e4ef8d5">
+<ul class="tab-content" id="563b0c3f-eb1f-4222-83f2-8bb4db7b10d3">
     
         <li class="active">
 <p><strong><em>Request</em></strong></p>
@@ -1871,7 +1871,7 @@ grant_type=authorization_code
 <a id="UserInfoReq"></a>
 ## UserInfo Request
 
-<ul class="tab" data-tab="f990b7b2-35c7-4564-8c60-680ffd3753a5">
+<ul class="tab" data-tab="f579fadc-2efd-4a5c-bb2b-f8b4e9861bd3">
     
         <li class="active">
             <a href="">Public- and private-key </a>
@@ -1882,7 +1882,7 @@ grant_type=authorization_code
         </li>
     
 </ul>
-<ul class="tab-content" id="f990b7b2-35c7-4564-8c60-680ffd3753a5">
+<ul class="tab-content" id="f579fadc-2efd-4a5c-bb2b-f8b4e9861bd3">
     
         <li class="active">
 <p><b><code>GET https://idp.<i><b>[e2e/prd]</b></i>.itsme.services/v2/userinfo</code></b></p>
@@ -2043,7 +2043,7 @@ Content-Type: application/json
 
 ## Revoke Request
 
-<ul class="tab" data-tab="94b09265-8210-4bdc-be44-1353e89071e0">
+<ul class="tab" data-tab="f2e30dba-7a35-4568-a88b-c1b97d4fa599">
     
         <li class="active">
             <a href="">Public- and private-key </a>
@@ -2054,7 +2054,7 @@ Content-Type: application/json
         </li>
     
 </ul>
-<ul class="tab-content" id="94b09265-8210-4bdc-be44-1353e89071e0">
+<ul class="tab-content" id="f2e30dba-7a35-4568-a88b-c1b97d4fa599">
     
         <li class="active">
 <p>Not applicable.</p>
@@ -2105,7 +2105,7 @@ Content-Type: application/json
 
 ### Example
 
-<ul class="tab" data-tab="c681cf8a-b297-4818-bcb1-29aa21dd7e75">
+<ul class="tab" data-tab="f894819d-7459-4768-bb50-7138d961094f">
     
         <li class="active">
             <a href="">Public- and private-key </a>
@@ -2116,7 +2116,7 @@ Content-Type: application/json
         </li>
     
 </ul>
-<ul class="tab-content" id="c681cf8a-b297-4818-bcb1-29aa21dd7e75">
+<ul class="tab-content" id="f894819d-7459-4768-bb50-7138d961094f">
     
         <li class="active">
 <p>Not applicable.</p>
